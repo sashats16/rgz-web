@@ -72,13 +72,12 @@ function loadChartData() {
   const amdCode = "R01060";
 
   // Используем CORS proxy для обхода ограничений
-  const cbUrl = `http://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=${dateReq1}&date_req2=${dateReq2}&VAL_NM_RQ=${amdCode}`;
-  const corsUrl = `https://api.allorigins.win/get?url=${encodeURIComponent(cbUrl)}`;
+  const cbUrl = `https://www.cbr.ru/scripts/XML_dynamic.asp?date_req1=${dateReq1}&date_req2=${dateReq2}&VAL_NM_RQ=${amdCode}`;
+  const corsUrl = `https://corsproxy.io/?${encodeURIComponent(cbUrl)}`;
 
   fetch(corsUrl)
-    .then((response) => response.json())
-    .then((data) => {
-      const xmlString = data.contents;
+    .then((response) => response.text())
+    .then((xmlString) => {
       const parser = new DOMParser();
       const xmlDoc = parser.parseFromString(xmlString, "text/xml");
 
@@ -97,8 +96,6 @@ function loadChartData() {
 
       if (chartData.length > 0) {
         createChart(chartData);
-      } else {
-        createChartWithTestData();
       }
     })
     .catch((error) => {
