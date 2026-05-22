@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курс валют - Совкомфлот</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .currency-calculator {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 30px;
+        }
+
+        .calculator-block {
+            margin-bottom: 25px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+        }
+
+        .calculator-block input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 2px solid #0066cc;
+            background-color: #e6f3ff;
+            font-size: 14px;
+        }
+
+        .calculator-block button {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .calculator-block button:hover {
+            background-color: #003366;
+        }
+
+        .result {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #e6f3ff;
+            font-weight: bold;
+            color: #003366;
+        }
+
+        .current-rate {
+            padding: 15px;
+            background-color: #fff3cd;
+            text-align: center;
+            font-size: 20px;
+        }
+
+        .chart-container {
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+
+        .chart-bars {
+            display: flex;
+            align-items: flex-end;
+            gap: 4px;
+            min-height: 240px;
+            padding: 10px;
+            background-color: #f8faff;
+            overflow-x: auto;
+        }
+
+        .chart-bar {
+            /* для равномерного распределения столбцов */
+            flex: 1 1 12px;
+            min-width: 12px;
+            background-color: #0066cc;
+            position: relative;
+            cursor: pointer;
+            transition: 0.15s;
+        }
+
+        .chart-bar:hover {
+            background-color: #003366;
+        }
+
+        .chart-info {
+            text-align: center;
+            padding: 10px;
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="sidebar-menu">
+        <div class="logo">
+            <img src="./logo.svg" alt="Совкомфлот">
+        </div>
+        <ul>
+            <li><a href="index.html">О компании</a></li>
+            <li><a href="news.html">Новости</a></li>
+            <li><a href="currency.html" class="active">Курс валют</a></li>
+            <li><a href="contacts.html">Контактные данные</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h1>Курс валют</h1>
+        <h2>Калькулятор: Армянский драм (AMD)</h2>
+
+        <div class="currency-calculator">
+            <div class="calculator-block">
+                <h3>Рубли в драмы</h3>
+                <input type="number" id="rubToAmd" placeholder="Введите сумму в RUB">
+                <button onclick="convertRubToAmd()">Конвертировать</button>
+                <div class="result" id="resultRubToAmd"></div>
+            </div>
+
+            <div class="calculator-block">
+                <h3>Драмы в рубли</h3>
+                <input type="number" id="amdToRub" placeholder="Введите сумму в AMD">
+                <button onclick="convertAmdToRub()">Конвертировать</button>
+                <div class="result" id="resultAmdToRub"></div>
+            </div>
+
+            <div class="current-rate">
+                <strong>Текущий курс:</strong> <span id="currentRate">Загрузка...</span>
+            </div>
+        </div>
+
+        <h2>Динамика курса за последний месяц</h2>
+        <div class="chart-container">
+            <div id="currencyChart" class="chart-bars"></div>
+        </div>
+        <div id="chartInfo" class="chart-info">Наведите на столбец для просмотра информации</div>
+    </main>
+
+    <a href="#" class="back-to-top" id="backToTop">Наверх</a>
+
+    <script src="script.js"></script>
+    <script src="currency.js"></script>
+</body>
+
+</html>
