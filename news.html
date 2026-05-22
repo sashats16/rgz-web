@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости - Совкомфлот</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .news-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .news-card {
+            background-color: white;
+            padding: 16px;
+            border: 1px solid #ddd;
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+
+        .news-image {
+            flex: 0 0 300px;
+            max-width: 300px;
+            overflow: hidden;
+        }
+
+        .news-image img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .news-content {
+            flex: 1 1 auto;
+        }
+
+        .news-date {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .news-preview {
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .show-more {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .show-more:hover {
+            background-color: #003366;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="sidebar-menu">
+        <div class="logo">
+            <img src="./logo.svg" alt="Совкомфлот">
+        </div>
+        <ul>
+            <li><a href="index.html">О компании</a></li>
+            <li><a href="news.html" class="active">Новости</a></li>
+            <li><a href="currency.html">Курс валют</a></li>
+            <li><a href="contacts.html">Контактные данные</a></li>
+            <li><a href="video.html">Видео</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h1>Новости компании</h1>
+
+        <div class="news-container">
+            <!-- Новость 1 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="./газовоз.jpg" alt="Газовоз">
+                </div>
+                <div class="news-content">
+                    <div class="news-date">15 мая 2026</div>
+                    <h3 class="news-title">Совкомфлот запустил новый газовоз</h3>
+                    <p class="news-preview">Компания пополнила свой флот современным газовозом ледового класса...
+                        <span class="full-text" style="display:none;">
+                            <br><br>Судно построено на верфи в Южной Корее и соответствует самым современным
+                            экологическим стандартам. Новый газовоз способен перевозить до 172 000 кубометров
+                            сжиженного природного газа.
+                        </span>
+                    </p>
+                    <button class="show-more">Показать полностью</button>
+                </div>
+            </div>
+
+            <!-- Новость 2 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="./Северный морской путь.jpg" alt="Северный морской путь">
+                </div>
+                <div class="news-content">
+                    <div class="news-date">10 мая 2026</div>
+                    <h3 class="news-title">Рекордные перевозки по СМП</h3>
+                    <p class="news-preview">За первый квартал 2026 года Совкомфлот перевез по Северному
+                        морскому пути рекордный объем грузов...
+                        <span class="full-text" style="display:none;">
+                            <br><br>Объем перевозок превысил 5 миллионов тонн, что на 25% больше показателей
+                            аналогичного периода прошлого года. Это подтверждает эффективность использования
+                            арктического маршрута.
+                        </span>
+                    </p>
+                    <button class="show-more">Показать полностью</button>
+                </div>
+            </div>
+
+            <!-- Новость 3 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="./Контракт СПГ.jpg" alt="Контракт СПГ">
+                </div>
+                <div class="news-content">
+                    <div class="news-date">5 мая 2026</div>
+                    <h3 class="news-title">Новый контракт на перевозку СПГ</h3>
+                    <p class="news-preview">Совкомфлот подписал долгосрочный контракт с азиатским партнером...
+                        <span class="full-text" style="display:none;">
+                            <br><br>Срок действия контракта составляет 15 лет. В рамках соглашения компания
+                            будет осуществлять перевозки сжиженного природного газа с российских заводов
+                            на рынки Азиатско-Тихоокеанского региона.
+                        </span>
+                    </p>
+                    <button class="show-more">Показать полностью</button>
+                </div>
+            </div>
+
+            <!-- Новость 4 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="./Безопасность.jpg" alt="Безопасность">
+                </div>
+                <div class="news-content">
+                    <div class="news-date">28 апреля 2026</div>
+                    <h3 class="news-title">Награды за безопасность</h3>
+                    <p class="news-preview">Флот Совкомфлота получил международное признание за высокие
+                        стандарты безопасности...
+                        <span class="full-text" style="display:none;">
+                            <br><br>Компания получила сертификат RightShip с высшим рейтингом. Это подтверждает
+                            приверженность Совкомфлота принципам безопасного и экологичного судоходства.
+                        </span>
+                    </p>
+                    <button class="show-more">Показать полностью</button>
+                </div>
+            </div>
+
+            <!-- Новость 5 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="./Цифровизация.jpg" alt="Цифровизация">
+                </div>
+                <div class="news-content">
+                    <div class="news-date">20 апреля 2026</div>
+                    <h3 class="news-title">Цифровизация флота</h3>
+                    <p class="news-preview">Совкомфлот внедрил новую систему мониторинга судов...
+                        <span class="full-text" style="display:none;">
+                            <br><br>Современная цифровая платформа позволяет в реальном времени отслеживать
+                            параметры работы судов, оптимизировать маршруты и снижать расход топлива.
+                            Это часть стратегии по повышению эффективности флота.
+                        </span>
+                    </p>
+                    <button class="show-more">Показать полностью</button>
+                </div>
+            </div>
+
+            <!-- Новость 6 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="./Обучение.jpg" alt="Обучение">
+                </div>
+                <div class="news-content">
+                    <div class="news-date">15 апреля 2026</div>
+                    <h3 class="news-title">Подготовка кадров</h3>
+                    <p class="news-preview">Совкомфлот открыл новую программу обучения моряков...
+                        <span class="full-text" style="display:none;">
+                            <br><br>Программа включает подготовку специалистов для работы на судах ледового
+                            класса и газовозах. Обучение проводится на базе собственных учебных центров
+                            компании.
+                        </span>
+                    </p>
+                    <button class="show-more">Показать полностью</button>
+                </div>
+            </div>
+
+            <!-- Новость 7 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="./Экология.jpg" alt="Экология">
+                </div>
+                <div class="news-content">
+                    <div class="news-date">8 апреля 2026</div>
+                    <h3 class="news-title">Экологические инициативы</h3>
+                    <p class="news-preview">Компания представила стратегию по снижению выбросов...
+                        <span class="full-text" style="display:none;">
+                            <br><br>Совкомфлот планирует к 2030 году снизить углеродный след на 40%.
+                            Для этого будут использоваться альтернативные виды топлива и современные
+                            технологии очистки выхлопных газов.
+                        </span>
+                    </p>
+                    <button class="show-more">Показать полностью</button>
+                </div>
+            </div>
+
+            <!-- Новость 8 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="./Финансы.jpg" alt="Финансы">
+                </div>
+                <div class="news-content">
+                    <div class="news-date">1 апреля 2026</div>
+                    <h3 class="news-title">Финансовые результаты</h3>
+                    <p class="news-preview">Совкомфлот опубликовал отчет за 2025 год...
+                        <span class="full-text" style="display:none;">
+                            <br><br>Выручка компании выросла на 15%, чистая прибыль превысила прогнозные
+                            показатели. Компания продолжает укреплять свои позиции на мировом рынке
+                            морских перевозок.
+                        </span>
+                    </p>
+                    <button class="show-more">Показать полностью</button>
+                </div>
+            </div>
+
+            <!-- Новость 9 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="./Ледовый танкер.jpg" alt="Ледовый танкер">
+                </div>
+                <div class="news-content">
+                    <div class="news-date">25 марта 2026</div>
+                    <h3 class="news-title">Новое судно ледового класса</h3>
+                    <p class="news-preview">На воду спущен новый танкер усиленного ледового класса...
+                        <span class="full-text" style="display:none;">
+                            <br><br>Судно способно самостоятельно преодолевать льды толщиной до 2 метров.
+                            Это уже пятое судно такой серии в составе флота Совкомфлота.
+                        </span>
+                    </p>
+                    <button class="show-more">Показать полностью</button>
+                </div>
+            </div>
+
+            <!-- Новость 10 -->
+            <div class="news-card">
+                <div class="news-image">
+                    <img src="./Университеты.jpg" alt="Университеты">
+                </div>
+                <div class="news-content">
+                    <div class="news-date">18 марта 2026</div>
+                    <h3 class="news-title">Партнерство с университетами</h3>
+                    <p class="news-preview">Совкомфлот подписал соглашения с ведущими морскими вузами...
+                        <span class="full-text" style="display:none;">
+                            <br><br>Компания будет поддерживать исследования в области арктического
+                            судостроения и готовить будущих специалистов для работы на современном флоте.
+                        </span>
+                    </p>
+                    <button class="show-more">Показать полностью</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <a href="#" class="back-to-top" id="backToTop">Наверх</a>
+
+    <script src="script.js"></script>
+    <script>
+        document.querySelectorAll('.show-more').forEach(button => {
+            button.addEventListener('click', function () {
+                const card = this.closest('.news-card');
+                const fullText = card.querySelector('.full-text');
+
+                if (fullText.style.display === 'none') {
+                    fullText.style.display = 'inline';
+                    this.textContent = 'Скрыть';
+                } else {
+                    fullText.style.display = 'none';
+                    this.textContent = 'Показать полностью';
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
