@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Видео - Совкомфлот</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .video-container {
+            background-color: white;
+            padding: 30px;
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+
+        .video-container h2 {
+            margin-top: 0;
+        }
+
+        .video-container iframe {
+            margin: 20px 0;
+            width: 100%;
+            height: 500px;
+        }
+
+        .video-description {
+            background-color: white;
+            padding: 30px;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="sidebar-menu">
+        <div class="logo">
+            <img src="./logo.svg" alt="Совкомфлот">
+        </div>
+        <ul>
+            <li><a href="index.html">О компании</a></li>
+            <li><a href="news.html">Новости</a></li>
+            <li><a href="currency.html">Курс валют</a></li>
+            <li><a href="contacts.html">Контактные данные</a></li>
+            <li><a href="video.html" class="active">Видео</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <h1>Видео о компании</h1>
+
+        <div class="video-container">
+            <h2>Совкомфлот - лидер арктических перевозок</h2>
+            <iframe src="https://vk.com/video_ext.php?oid=-506729&id=456239036&hash=891daf8c6bed2f5b&hd=3"
+                allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" frameborder="0"
+                allowfullscreen></iframe>
+        </div>
+
+        <div class="video-description">
+            <h3>О видео</h3>
+            <p>Видео рассказывает о деятельности компании Совкомфлот, её флоте,
+                достижениях в области арктических перевозок и перевозках сжиженного природного газа.</p>
+        </div>
+    </main>
+
+    <a href="#" class="back-to-top" id="backToTop">↑ Наверх</a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
